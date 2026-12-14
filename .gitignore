@@ -1,0 +1,5 @@
+.DS_Store
+.cloudflare/
+.wrangler/
+.dev.vars*
+.env*
