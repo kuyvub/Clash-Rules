@@ -12,6 +12,7 @@ proxy-providers:
       enable: true
       url: https://www.gstatic.com/generate_204
       interval: 3600
+      lazy: true
       timeout: 5000
       expected-status: 204
   备用机场:
@@ -25,6 +26,7 @@ proxy-providers:
       enable: true
       url: https://www.gstatic.com/generate_204
       interval: 3600
+      lazy: true
       timeout: 5000
       expected-status: 204
 
@@ -368,6 +370,7 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     use: [主力机场, 备用机场]
@@ -718,6 +721,7 @@ proxy-groups:
   - name: US-fixed
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场, 备用机场]
     filter: "(?i)(^|[^a-z0-9])US[-_ ]Fixed($|[^a-z0-9])"
@@ -727,6 +731,7 @@ proxy-groups:
   - name: TW-fixed
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场, 备用机场]
     filter: "(?i)(^|[^a-z0-9])TW[-_ ]Fixed($|[^a-z0-9])"
@@ -736,6 +741,7 @@ proxy-groups:
   - name: JP-fixed
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场, 备用机场]
     filter: "(?i)(^|[^a-z0-9])JP[-_ ]Fixed($|[^a-z0-9])"
@@ -746,6 +752,7 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     proxies:
@@ -757,6 +764,7 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     proxies:
@@ -768,6 +776,7 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     proxies:
@@ -779,6 +788,7 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     proxies:
@@ -790,6 +800,7 @@ proxy-groups:
     type: fallback
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     proxies:
@@ -802,6 +813,7 @@ proxy-groups:
     hidden: true
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     use: [主力机场, 备用机场]
@@ -813,6 +825,7 @@ proxy-groups:
     hidden: true
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     use: [主力机场, 备用机场]
@@ -823,6 +836,7 @@ proxy-groups:
     hidden: true
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     use: [主力机场, 备用机场]
@@ -833,6 +847,7 @@ proxy-groups:
     hidden: true
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     use: [主力机场, 备用机场]
@@ -843,6 +858,7 @@ proxy-groups:
     hidden: true
     url: https://www.gstatic.com/generate_204
     interval: 3600
+    lazy: true
     timeout: 5000
     expected-status: 204
     use: [主力机场, 备用机场]
@@ -851,6 +867,7 @@ proxy-groups:
   - name: 主力-美国
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场]
     filter: "(?i)(美国|美|USA|US|United States|🇺🇸)"
@@ -860,6 +877,7 @@ proxy-groups:
   - name: 主力-台湾
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场]
     filter: "(?i)(台湾|台|TW|Taiwan|TAIWAN|TaiWan|🇹🇼)"
@@ -869,6 +887,7 @@ proxy-groups:
   - name: 主力-新加坡
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场]
     filter: "(?i)(新加坡|狮城|坡|SG|Singapore|🇸🇬)"
@@ -878,6 +897,7 @@ proxy-groups:
   - name: 主力-日本
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场]
     filter: "(?i)(日本|日|JP|Japan|JPAN|🇯🇵)"
@@ -887,6 +907,7 @@ proxy-groups:
   - name: 主力-香港
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [主力机场]
     filter: "(?i)(香港|🇭🇰|Hong[ _-]*Kong|(^|[^a-z])HKG?($|[^a-z]|IEPL|IPLC))"
@@ -896,6 +917,7 @@ proxy-groups:
   - name: 备用-美国
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [备用机场]
     filter: "(?i)(美国|美|USA|US|United States|🇺🇸)"
@@ -905,6 +927,7 @@ proxy-groups:
   - name: 备用-台湾
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [备用机场]
     filter: "(?i)(台湾|台|TW|Taiwan|TAIWAN|TaiWan|🇹🇼)"
@@ -914,6 +937,7 @@ proxy-groups:
   - name: 备用-新加坡
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [备用机场]
     filter: "(?i)(新加坡|狮城|坡|SG|Singapore|🇸🇬)"
@@ -923,6 +947,7 @@ proxy-groups:
   - name: 备用-日本
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [备用机场]
     filter: "(?i)(日本|日|JP|Japan|JPAN|🇯🇵)"
@@ -932,6 +957,7 @@ proxy-groups:
   - name: 备用-香港
     type: fallback
     interval: 3600
+    lazy: true
     url: https://www.gstatic.com/generate_204
     use: [备用机场]
     filter: "(?i)(香港|🇭🇰|Hong[ _-]*Kong|(^|[^a-z])HKG?($|[^a-z]|IEPL|IPLC))"

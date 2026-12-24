@@ -32,6 +32,11 @@ jobs:
           template = File.read('Clash/Config/Profiles4TZH.yaml')
           profile = YAML.safe_load(template, aliases: false)
           providers = profile.fetch('proxy-providers')
+          checks = providers.values.map { |provider| provider.fetch('health-check') }
+          checks += profile.fetch('proxy-groups').select { |group| %w[fallback url-test load-balance].include?(group['type']) }
+          checks.each do |check|
+            abort 'Clash health checks must be hourly and lazy' unless check['interval'] == 3600 && check['lazy'] == true
+          end
           expected_urls = {
             '主力机场' => '@@TZH_MAIN_SUBSCRIPTION_URL@@',
             '备用机场' => '@@TZH_BACKUP_SUBSCRIPTION_URL@@'
